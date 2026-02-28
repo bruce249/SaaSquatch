@@ -1,0 +1,7 @@
+# API keys (auto-saved by app)
+.streamlit/keys.json
+
+# Python
+__pycache__/
+*.pyc
+.env
